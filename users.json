@@ -1,0 +1,205 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@email.com",
+      "password": "admin1234",
+      "role": "HR",
+      "name": "Admin",
+      "department": "HR",
+      "designation": "Admin HR",
+      "profilePicture": "",
+      "contactNumber": "9867564566",
+      "address": "003, 12th block, Suncity apts, HSR Layout",
+      "dateOfJoining": "2025-02-03",
+      "employeeId": "EMP001",
+      "dateOfBirth": "2002-07-23",
+      "gender": "Female",
+      "isActive": true,
+      "totalLeaveBalance": 30,
+      "leaveHistory": [
+        {
+          "leaveId": "101",
+          "leaveAppliedDate": "2026-03-03",
+          "startDate": "2026-04-10",
+          "endDate": "2026-04-12",
+          "days": 3,
+          "reason": "Family function",
+          "status": "declined"
+        }
+      ],
+      "skills": "HR, Management"
+    },
+    {
+      "id": "e280",
+      "name": "Ameya",
+      "email": "ameya@email.com",
+      "employeeId": "EMP002",
+      "role": "employee",
+      "department": "Full Stack Dev",
+      "designation": "Manager Technology",
+      "dateOfJoining": "2026-03-06",
+      "totalLeaveBalance": 21,
+      "isActive": true,
+      "password": "ameya1234",
+      "leaveHistory": [
+        {
+          "leaveId": "1",
+          "leaveAppliedDate": "2026-03-09",
+          "startDate": "2026-03-10",
+          "endDate": "2026-03-10",
+          "reason": "test add for pending",
+          "days": 1,
+          "status": "granted"
+        },
+        {
+          "leaveId": "2",
+          "leaveAppliedDate": "2026-03-09",
+          "startDate": "2026-03-11",
+          "endDate": "2026-03-11",
+          "reason": "test add for pending",
+          "days": 1,
+          "status": "granted"
+        },
+        {
+          "leaveId": "4",
+          "leaveAppliedDate": "2026-03-09",
+          "startDate": "2026-03-17",
+          "endDate": "2026-03-17",
+          "reason": "test update and header refresh",
+          "days": 1,
+          "status": "granted"
+        },
+        {
+          "leaveId": "5",
+          "leaveAppliedDate": "2026-03-11",
+          "startDate": "2026-05-14",
+          "endDate": "2026-05-15",
+          "reason": "testing may14-15 update and refresh table",
+          "days": 2,
+          "status": "declined"
+        },
+        {
+          "leaveAppliedDate": "2026-03-14",
+          "startDate": "2026-03-24",
+          "endDate": "2026-03-24",
+          "reason": "test total balance",
+          "days": 1,
+          "status": "granted",
+          "leaveId": 1773490170724
+        }
+      ],
+      "skills": "Java",
+      "dateOfBirth": "1990-02-08",
+      "contactNumber": "9856777888",
+      "gender": "Male",
+      "address": "123, Star heights, HSR layout, Bangalore"
+    },
+    {
+      "id": "8685",
+      "name": "Maya",
+      "email": "maya@email.com",
+      "employeeId": "EMP003",
+      "role": "employee",
+      "department": "Front End team",
+      "designation": "React Developer",
+      "dateOfJoining": "2026-03-04",
+      "totalLeaveBalance": 21,
+      "isActive": true,
+      "password": "maya1234",
+      "leaveHistory": [
+        {
+          "leaveId": "9",
+          "startDate": "2026-03-12",
+          "endDate": "2026-03-14",
+          "reason": "test1",
+          "days": 3,
+          "status": "granted",
+          "leaveAppliedDate": "2026-03-07"
+        },
+        {
+          "leaveId": "10",
+          "leaveAppliedDate": "2026-03-08",
+          "startDate": "2026-03-17",
+          "endDate": "2026-03-17",
+          "reason": "testing end empty data",
+          "days": 1,
+          "status": "granted"
+        },
+        {
+          "leaveAppliedDate": "2026-03-14",
+          "startDate": "2026-08-13",
+          "endDate": "2026-08-13",
+          "reason": "trip",
+          "days": 1,
+          "status": "pending",
+          "leaveId": 1773499777382
+        }
+      ],
+      "skills": "React, JS, CSS, RTK",
+      "contactNumber": "9856456769",
+      "gender": "Female",
+      "address": "001,6th block, 5th sector, HSR Layout",
+      "dateOfBirth": "1995-02-07"
+    },
+    {
+      "id": "8bff",
+      "name": "Ganesh",
+      "email": "ganesh@email.com",
+      "employeeId": "EMP004",
+      "role": "employee",
+      "department": "UX/UI ",
+      "designation": "UX designer",
+      "dateOfJoining": "2026-03-03",
+      "totalLeaveBalance": 24,
+      "isActive": true,
+      "password": "gan1234",
+      "leaveHistory": [
+        {
+          "leaveId": "14",
+          "leaveAppliedDate": "2026-03-11",
+          "startDate": "2026-05-13",
+          "endDate": "2026-05-13",
+          "reason": "Birthday",
+          "days": 1,
+          "status": "granted"
+        },
+        {
+          "leaveId": 1773236238098,
+          "leaveAppliedDate": "2026-03-11",
+          "startDate": "2026-11-19",
+          "endDate": "2026-11-19",
+          "reason": "travel",
+          "days": 1,
+          "status": "declined"
+        },
+        {
+          "leaveAppliedDate": "2026-03-14",
+          "startDate": "2026-05-21",
+          "endDate": "2026-05-22",
+          "reason": "trip to blr",
+          "days": 2,
+          "status": "pending",
+          "leaveId": 1773393476426
+        }
+      ],
+      "skills": "Testing",
+      "dateOfBirth": "1975-01-14",
+      "contactNumber": "5678978978",
+      "address": "1001,12th Block, 14th main road, jayanagar 5th block, bangalore",
+      "gender": "Male"
+    },
+    {
+      "id": "59bb",
+      "name": "Mahi",
+      "email": "mahi@email.com",
+      "employeeId": "EMP005",
+      "role": "employee",
+      "department": "Full Stack",
+      "designation": "developer",
+      "dateOfJoining": "2026-03-20",
+      "totalLeaveBalance": 25,
+      "isActive": false
+    }
+  ]
+}
